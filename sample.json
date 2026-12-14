@@ -1,0 +1,25 @@
+{
+  "code": "ok",
+  "data": {
+    "items": [
+      {
+        "id": "01",
+        "title": "帐篷清单",
+        "metrics": {
+          "likes": 80,
+          "favorites": 32
+        }
+      },
+      {
+        "id": "02",
+        "title": "营地随拍",
+        "metrics": {
+          "likes": 0
+        }
+      }
+    ]
+  },
+  "page": {
+    "has_more": false
+  }
+}
