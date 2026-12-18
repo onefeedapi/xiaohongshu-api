@@ -4,6 +4,23 @@ Rank notes by saves per 100 likes. 按每百赞收藏数排序，点赞为零或
 
 [中文接口说明](https://onefeedapi.com/zh/apis/xiaohongshu/notes/search/?utm_source=github&utm_medium=referral&utm_campaign=xiaohongshu-api) · [API reference](https://onefeedapi.com/apis/xiaohongshu/notes/search/?utm_source=github&utm_medium=referral&utm_campaign=xiaohongshu-api) · [Console](https://onefeedapi.com/console/?utm_source=github&utm_medium=referral&utm_campaign=xiaohongshu-api)
 
+## 从小红书笔记搜索到选样 · Choose a RedNote sample
+
+要分析读者疑问，先按评论数找候选笔记。核对主题后只选一篇，把公开链接交给[评论导出脚本](https://github.com/onefeedapi/xiaohongshu-comment-export)。记录搜索时间和排序方式，避免把高互动样本当成整个品类。
+
+For a discussion sample, sort by comments, inspect relevance and select one note. Searching and fetching comments are separate billable operations.
+
+API 参数示例 · Example parameters for `xiaohongshu.notes.search`
+
+```json
+{
+  "query": "手冲咖啡",
+  "sort": "most_comments"
+}
+```
+
+[操作说明 · Guide](https://onefeedapi.com/zh/apis/xiaohongshu/notes/search/?utm_source=github&utm_medium=referral&utm_campaign=xiaohongshu-api&utm_content=readme)
+
 ## 本地运行 · Offline demo
 
 Python 3.9+ · No key or installation required. All demo records are synthetic.
