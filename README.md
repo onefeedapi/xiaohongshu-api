@@ -1,8 +1,12 @@
-# Xiaohongshu API · 小红书收藏分析
+# 小红书笔记搜索 API 与收藏分析 · Search Xiaohongshu (RedNote) notes and compare saves
+
+[中文教程](README.zh-CN.md) · [English guide](README.en.md)
+
+[免费注册并领取试用额度](https://onefeedapi.com/console/?utm_source=github&utm_medium=referral&utm_campaign=xiaohongshu-api&utm_content=readme_zh) · [查看定价](https://onefeedapi.com/zh/pricing/?utm_source=github&utm_medium=referral&utm_campaign=xiaohongshu-api&utm_content=readme_zh) · [Sign up for trial credit](https://onefeedapi.com/en/console/?utm_source=github&utm_medium=referral&utm_campaign=xiaohongshu-api&utm_content=readme_en) · [Pricing](https://onefeedapi.com/pricing/?utm_source=github&utm_medium=referral&utm_campaign=xiaohongshu-api&utm_content=readme_en)
 
 Rank notes by saves per 100 likes. 按每百赞收藏数排序，点赞为零或收藏数缺失时保留空值。这个指标不能代替曝光转化率。
 
-[中文接口说明](https://onefeedapi.com/zh/apis/xiaohongshu/notes/search/?utm_source=github&utm_medium=referral&utm_campaign=xiaohongshu-api) · [API reference](https://onefeedapi.com/apis/xiaohongshu/notes/search/?utm_source=github&utm_medium=referral&utm_campaign=xiaohongshu-api) · [Console](https://onefeedapi.com/console/?utm_source=github&utm_medium=referral&utm_campaign=xiaohongshu-api)
+[中文接口说明](https://onefeedapi.com/zh/apis/xiaohongshu/notes/search/?utm_source=github&utm_medium=referral&utm_campaign=xiaohongshu-api) · [API reference](https://onefeedapi.com/apis/xiaohongshu/notes/search/?utm_source=github&utm_medium=referral&utm_campaign=xiaohongshu-api)
 
 ## 从小红书笔记搜索到选样 · Choose a RedNote sample
 
