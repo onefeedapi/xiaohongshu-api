@@ -126,3 +126,15 @@ Each live run creates a new request. Successful empty pages may use credits. Fai
 研究收藏意愿时先固定排序，再比较同页笔记。按最多收藏筛出的样本会偏向收藏量高的内容。
 
 Record the sort mode alongside each export to make selection bias visible.
+
+## [小红书笔记搜索](https://onefeedapi.com/zh/guides/xiaohongshu-search-export-notes/?utm_source=github&utm_medium=referral&utm_campaign=xiaohongshu-api&utm_content=rednote-note-research) · [RedNote note search](https://onefeedapi.com/guides/xiaohongshu-search-export-notes/?utm_source=github&utm_medium=referral&utm_campaign=xiaohongshu-api&utm_content=rednote-note-research)
+
+示例 · 第一页有 A、B，第二页有 B、C。只把 C 计入第二页新增，B 保留两次出现的位置，方便回查排序。
+
+Example · With pages [A, B] and [B, C], only C is new on page two. Keep both positions for B if you track ranking.
+
+[查看技能 · Review skill](https://github.com/onefeedapi/skills/tree/main/rednote-note-research/SKILL.md)
+
+`npx skills add onefeedapi/skills --skill rednote-note-research`
+
+[在 Apify 预览费用 · Preview costs on Apify](https://apify.com/onefeedapi/xiaohongshu-note-search)
