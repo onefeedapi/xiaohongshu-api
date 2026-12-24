@@ -8,6 +8,43 @@ Rank notes by saves per 100 likes. 按每百赞收藏数排序，点赞为零或
 
 [中文接口说明](https://onefeedapi.com/zh/apis/xiaohongshu/notes/search/?utm_source=github&utm_medium=referral&utm_campaign=xiaohongshu-api) · [API reference](https://onefeedapi.com/apis/xiaohongshu/notes/search/?utm_source=github&utm_medium=referral&utm_campaign=xiaohongshu-api)
 
+<!-- task-install -->
+
+## 置顶笔记会影响近期样本吗？ · Separate pinned posts from recent work
+
+[查看技能说明 · Review instructions](https://github.com/onefeedapi/skills/tree/main/rednote-pinned-audit)
+
+```sh
+npx skills add onefeedapi/skills --skill rednote-pinned-audit
+```
+
+只看已有笔记。置顶 A 发布于去年，B、C 发布于本周。保留置顶标记，近期样本仅计算 B、C。
+
+A pinned post dates from last year. B and C appeared this week. Keep A in the profile audit and use only B and C for the weekly sample.
+
+<details>
+<summary>其他任务 · Choose one command</summary>
+
+[小红书蒲公英种草热门笔记选题 · rednote-seeding-board](https://github.com/onefeedapi/skills/tree/main/rednote-seeding-board)
+
+`npx skills add onefeedapi/skills --skill rednote-seeding-board`
+
+[小红书与抖音搜索联想对照 · rednote-douyin-intent](https://github.com/onefeedapi/skills/tree/main/rednote-douyin-intent)
+
+`npx skills add onefeedapi/skills --skill rednote-douyin-intent`
+
+[话题重叠度与新增素材 · hashtag-overlap](https://github.com/onefeedapi/creator-desk/tree/main/hashtag-overlap)
+
+`npx skills add onefeedapi/creator-desk --skill hashtag-overlap`
+
+[爆款选题证据核验 · pitch-evidence](https://github.com/onefeedapi/creator-desk/tree/main/pitch-evidence)
+
+`npx skills add onefeedapi/creator-desk --skill pitch-evidence`
+
+</details>
+
+<!-- /task-install -->
+
 ## 从小红书笔记搜索到选样 · Choose a RedNote sample
 
 要分析读者疑问，先按评论数找候选笔记。核对主题后只选一篇，把公开链接交给[评论导出脚本](https://github.com/onefeedapi/xiaohongshu-comment-export)。记录搜索时间和排序方式，避免把高互动样本当成整个品类。

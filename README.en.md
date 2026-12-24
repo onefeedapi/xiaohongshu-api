@@ -4,6 +4,41 @@
 
 Start a camping gear review by searching for frequently saved notes. The tent checklist has 32 saves and 80 likes, or 40 saves per 100 likes. Keep missing saves blank so incomplete notes do not look unpopular.
 
+<!-- task-install -->
+
+## Separate pinned posts from recent work
+
+[Review instructions](https://github.com/onefeedapi/skills/tree/main/rednote-pinned-audit)
+
+```sh
+npx skills add onefeedapi/skills --skill rednote-pinned-audit
+```
+
+A pinned post dates from last year. B and C appeared this week. Keep A in the profile audit and use only B and C for the weekly sample.
+
+<details>
+<summary>Other tasks — choose one command</summary>
+
+[rednote-seeding-board](https://github.com/onefeedapi/skills/tree/main/rednote-seeding-board)
+
+`npx skills add onefeedapi/skills --skill rednote-seeding-board`
+
+[rednote-douyin-intent](https://github.com/onefeedapi/skills/tree/main/rednote-douyin-intent)
+
+`npx skills add onefeedapi/skills --skill rednote-douyin-intent`
+
+[hashtag-overlap](https://github.com/onefeedapi/creator-desk/tree/main/hashtag-overlap)
+
+`npx skills add onefeedapi/creator-desk --skill hashtag-overlap`
+
+[pitch-evidence](https://github.com/onefeedapi/creator-desk/tree/main/pitch-evidence)
+
+`npx skills add onefeedapi/creator-desk --skill pitch-evidence`
+
+</details>
+
+<!-- /task-install -->
+
 ## Try the example and check the result
 
 Run from the repository root.

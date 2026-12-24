@@ -4,6 +4,41 @@
 
 搜露营装备时，先按收藏量筛选笔记，再看收藏和点赞。样例帐篷清单有 80 个赞和 32 次收藏，每百赞对应 40 次收藏。收藏数缺失时不要补零。
 
+<!-- task-install -->
+
+## 置顶笔记会影响近期样本吗？
+
+[查看技能说明](https://github.com/onefeedapi/skills/tree/main/rednote-pinned-audit)
+
+```sh
+npx skills add onefeedapi/skills --skill rednote-pinned-audit
+```
+
+只看已有笔记。置顶 A 发布于去年，B、C 发布于本周。保留置顶标记，近期样本仅计算 B、C。
+
+<details>
+<summary>其他任务，按需选择一条命令</summary>
+
+[小红书蒲公英种草热门笔记选题](https://github.com/onefeedapi/skills/tree/main/rednote-seeding-board)
+
+`npx skills add onefeedapi/skills --skill rednote-seeding-board`
+
+[小红书与抖音搜索联想对照](https://github.com/onefeedapi/skills/tree/main/rednote-douyin-intent)
+
+`npx skills add onefeedapi/skills --skill rednote-douyin-intent`
+
+[话题重叠度与新增素材](https://github.com/onefeedapi/creator-desk/tree/main/hashtag-overlap)
+
+`npx skills add onefeedapi/creator-desk --skill hashtag-overlap`
+
+[爆款选题证据核验](https://github.com/onefeedapi/creator-desk/tree/main/pitch-evidence)
+
+`npx skills add onefeedapi/creator-desk --skill pitch-evidence`
+
+</details>
+
+<!-- /task-install -->
+
 ## 示例与结果核对
 
 在仓库根目录运行。
