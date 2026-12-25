@@ -2,6 +2,8 @@
 
 [English](README.en.md) · [OneFeedAPI](README.md)
 
+[Export sample.json to CSV in Chrome · 离线导出表格](https://github.com/onefeedapi/social-data-exporter)
+
 搜露营装备时，先按收藏量筛选笔记，再看收藏和点赞。样例帐篷清单有 80 个赞和 32 次收藏，每百赞对应 40 次收藏。收藏数缺失时不要补零。
 
 <!-- task-install -->

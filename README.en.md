@@ -2,6 +2,20 @@
 
 [简体中文](README.zh-CN.md) · [OneFeedAPI](README.md)
 
+## Check a RedNote product shortlist before fetching comments
+
+From the repository root, run this offline check with Python 3. No key or network access is needed.
+
+```sh
+python3 report.py --input sample.json
+```
+
+The sample includes two notes. Only one has enough information to compute a save rate. Filter out null ratios before sorting, then use the original note ID for a follow-up comment request. Keep a separate column for the search term so overlapping searches can be audited.
+
+For a spreadsheet, open [sample.json](sample.json) in the [Chrome exporter](https://github.com/onefeedapi/social-data-exporter) and save CSV. The extension exports the original fields after ID deduplication. Python computes the report above.
+
+[API parameters and pricing](https://onefeedapi.com/apis/xiaohongshu/notes/search/) · Apify listings (availability varies) · [Note search](https://apify.com/onefeedapi/xiaohongshu-note-search) · [Comment export](https://apify.com/onefeedapi/xiaohongshu-comment-export)
+
 Start a camping gear review by searching for frequently saved notes. The tent checklist has 32 saves and 80 likes, or 40 saves per 100 likes. Keep missing saves blank so incomplete notes do not look unpopular.
 
 <!-- task-install -->
